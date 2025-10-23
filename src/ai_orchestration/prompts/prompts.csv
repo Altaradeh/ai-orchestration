@@ -1,0 +1,11 @@
+prompt_name,prompt_template
+summarize_text,Summarize the following text in 2 sentences:\n{input}
+generate_questions,Generate 3 comprehension questions based on this summary:\n{input}
+explain_concepts,Explain any difficult concepts from the following questions and answers:\n{input}
+sentiment_analysis,Determine the sentiment of this text:\n{input}
+rewrite_professional,Rewrite the following text in a professional tone:\n{input}
+simplify_text,Simplify the following text for a 10-year-old:\n{input}
+expand_with_examples,Expand the text with relevant examples:\n{input}
+suggest_title,Suggest a concise title for this text:\n{input}
+keyword_extraction,Extract the main keywords from:\n{input}
+improve_english,Improve the English of the following text:\n{input}
